@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T19:36:49+00:00",
+  "updated_at": "2026-12-27T23:41:40+00:00",
   "items": {
     "asa-2026-congress-da8bd39c7f": {
       "first_seen_at": "2026-11-24T17:29:23+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -29,7 +29,7 @@
     },
     "asa-2027-other_deadline-6afdcb6a46": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -54,7 +54,7 @@
     },
     "asa-2027-other_deadline-3ca24fd49e": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -79,7 +79,7 @@
     },
     "asa-2027-other_deadline-5d1c2973ac": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -104,7 +104,7 @@
     },
     "asa-2027-other_deadline-d6c10c6ed0": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -129,7 +129,7 @@
     },
     "asa-2027-other_deadline-366d1ccf68": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -154,7 +154,7 @@
     },
     "asa-2027-abstract_open-571f9d0358": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -179,7 +179,7 @@
     },
     "asa-2027-abstract_deadline-3fe4b73733": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -204,7 +204,7 @@
     },
     "cba-2026-congress-5c2f046ecc": {
       "first_seen_at": "2026-09-25T01:23:22+00:00",
-      "last_seen_at": "2026-12-27T19:36:49+00:00",
+      "last_seen_at": "2026-12-27T23:41:40+00:00",
       "status": "active",
       "event": {
         "series": "CBA",
