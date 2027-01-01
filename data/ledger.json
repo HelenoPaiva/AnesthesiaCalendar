@@ -1,35 +1,9 @@
 {
-  "updated_at": "2027-01-01T15:43:50+00:00",
+  "updated_at": "2027-01-01T22:06:21+00:00",
   "items": {
-    "asa-2026-congress-da8bd39c7f": {
-      "first_seen_at": "2026-11-24T17:29:23+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
-      "status": "active",
-      "event": {
-        "series": "ASA",
-        "year": 2026,
-        "type": "congress",
-        "start_date": "2026-10-16",
-        "end_date": "2026-10-20",
-        "location": "ASA Annual Meeting",
-        "link": "https://www.asahq.org/meetings/anesthesiology-annual-meeting",
-        "priority": 10,
-        "title": {
-          "en": "ANESTHESIOLOGY 2026 — ASA Annual Meeting",
-          "pt": "ANESTHESIOLOGY 2026 — Congresso anual da ASA"
-        },
-        "evidence": {
-          "url": "https://www.asahq.org/meetings/anesthesiology-annual-meeting",
-          "snippet": "October 16-20, 2026",
-          "field": "meeting_range"
-        },
-        "source": "scraped",
-        "id": "asa-2026-congress-da8bd39c7f"
-      }
-    },
     "asa-2027-other_deadline-6afdcb6a46": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -54,7 +28,7 @@
     },
     "asa-2027-other_deadline-3ca24fd49e": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -79,7 +53,7 @@
     },
     "asa-2027-other_deadline-5d1c2973ac": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -104,7 +78,7 @@
     },
     "asa-2027-other_deadline-d6c10c6ed0": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -129,7 +103,7 @@
     },
     "asa-2027-other_deadline-366d1ccf68": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -154,7 +128,7 @@
     },
     "asa-2027-abstract_open-571f9d0358": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -179,7 +153,7 @@
     },
     "asa-2027-abstract_deadline-3fe4b73733": {
       "first_seen_at": "2026-11-23T08:53:32+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "ASA",
@@ -204,7 +178,7 @@
     },
     "cba-2026-congress-5c2f046ecc": {
       "first_seen_at": "2026-09-25T01:23:22+00:00",
-      "last_seen_at": "2027-01-01T15:43:50+00:00",
+      "last_seen_at": "2027-01-01T22:06:21+00:00",
       "status": "active",
       "event": {
         "series": "CBA",
@@ -230,6 +204,7 @@
     }
   },
   "warnings": [
+    "[ASA] ASA: failed to fetch https://www.asahq.org/meetings/anesthesiology-annual-meeting: The read operation timed out",
     "[CBA DEBUG] block_sample='<h1 class=\"page-title\" >Congresso Brasileiro de Anestesiologia</h1> <div id=\"programa\"> <div class=\"detalhes mb-5\"> <div class=\"data\"><i class=\"icon data\"></i>26 a 29 de novembro de 2026</div> <div cl' (v2026-01-19d)",
     "[CBA DEBUG] parsed_range=2026-11-26..2026-11-29 location='Fortaleza - CE' link='https://www.cba2026.com.br/' (v2026-01-19d)",
     "[CBA DEBUG] scraper version v2026-01-19d",
